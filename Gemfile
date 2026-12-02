@@ -4,7 +4,7 @@ ruby '3.4.13'
 
 source 'https://rubygems.org'
 
-gem 'avro', '~> 1.10.0'
+gem 'avro', '~> 1.11.3'
 gem 'avro-resolution_canonical_form', '>= 0.2.0'
 gem 'bootsnap', require: false
 gem 'grape', '~> 2.2.0' # newer versions result in content-type issues
